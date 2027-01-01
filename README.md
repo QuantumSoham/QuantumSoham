@@ -1,27 +1,48 @@
  [![MasterHead](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)](https://github.com/QuantumSoham)
    
-<h1 align="center">Hi, I'm Soham</h1>
-<h3 align="center">A curious mind exploring the cyberspace💻 and writing code for a cause👨‍💻.</h3>
-<img align="right" alt="Coding" width="400" src="https://camo.githubusercontent.com/ef5b54ea1517226192d87b3e2c66cc0ef1859884f8b6a12f708c32b6e7bcafa4/68747470733a2f2f63646e2e766f782d63646e2e636f6d2f7468756d626f722f30416e7248616d4e34364571707a5079756e6a38534d536a5944383d2f3078303a343830783237302f31343030783933332f66696c746572733a666f63616c283230327839373a32373878313733293a6e6f5f75707363616c6528292f63646e2e766f782d63646e2e636f6d2f75706c6f6164732f63686f7275735f696d6167652f696d6167652f37323137303233322f6c6f6669626f796769662e362e676966">
+# Soham Chatterjee
 
-- 🌱 I’m currently learning **web developmemt and machine learning.**
+Software engineer working on backend services, AI/ML systems and cloud infrastructure.
+Open-source contributor to **Apache CloudStack**. Based in India.
 
-- 👨‍💻 All of my projects are available at [https://github.com/QuantumSoham](https://github.com/QuantumSoham) 
+## What I work on
 
-- 💬 Ask me about **computer science, web development, machine learning**
+- **Backend and enterprise systems:** Java services, event-driven integration with Kafka, Angular front ends
+- **AI / ML:** RAG pipelines, agentic LLM workflows, model serving behind APIs
+- **Cloud and MLOps:** Docker, Kubernetes, AWS, CI/CD with GitHub Actions
 
-- 📫 Reach me at **chatterjeesoham2003@gmail.com**
-  
-- Strong Hands 💪: **HTML, CSS, Javascript, Node Js, React Js, Next JS, LLM, Lang Chain, Lang Graph, AWS**
-  
+## Open source
 
-  
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/soham chatterjee" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="soham chatterjee" height="30" width="40" /></a>
-</p>
+**Apache CloudStack**
+- [#15024](https://github.com/apache/cloudstack/pull/15024): optional description for private gateways (API, database and UI). *Merged.*
+- [#15112](https://github.com/apache/cloudstack/pull/15112): the same for static routes, with unit tests. *In review.*
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Experience
 
+- **Samsung India, Summer Intern (2024–25):** built an agentic RAG system with self-query framing, self-reflection and document retrieval; improved retrieval efficiency by 90%.
+- **GDSC, Web Development:** built a registration platform for 4,000+ live users for the DevsHouse hackathon, run with Google and MLH.
+- **VIT research internship:** an LSTM-CNN + T5 model to translate sign language into English sentences on low-power devices.
 
+## Skills
+
+| Area | Tools |
+|---|---|
+| Languages | Java, Python, JavaScript, Bash |
+| Backend | Spring-style microservices, Kafka, REST/gRPC, MySQL, MongoDB |
+| AI / ML | PyTorch, TensorFlow, LangChain, LangGraph, RAG, MLflow, vector stores |
+| Cloud | AWS (Lambda), Docker, Kubernetes, GitHub Actions |
+| Web | React, Next.js, Node.js, Angular |
+
+**Certifications:** AWS Cloud Practitioner · Postman API Expert
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/sohamchatterjee-7840b7239) · chatterjeesoham2003@gmail.com
+
+Decisions for you
+
+1. Privacy caveat. Your LinkedIn headline and experience list the employer. The README links to LinkedIn, so anyone who clicks through sees it. If you want to keep it private, hide or edit it on LinkedIn too. The README alone doesn't do it.
+2. "Spring-style microservices." I wrote that for "Java microservices". Change it to the framework you actually use, or just "Java microservices".
+3. The 90% figure is your own claim from LinkedIn. Keep it only if you can explain how it was measured. Interviewers ask.
+4. Student or job status. I left out "seeking fresher roles" and the current job. Say so if you want a line like "open to AI/ML and backend roles".
+5. Email. It's already public on LinkedIn, so I kept it. Delete it if you prefer.
