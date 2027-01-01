@@ -35,14 +35,4 @@ Open-source contributor to **Apache CloudStack**. Based in India.
 
 **Certifications:** AWS Cloud Practitioner · Postman API Expert
 
-## Contact
 
-[LinkedIn](https://www.linkedin.com/in/sohamchatterjee-7840b7239) · chatterjeesoham2003@gmail.com
-
-Decisions for you
-
-1. Privacy caveat. Your LinkedIn headline and experience list the employer. The README links to LinkedIn, so anyone who clicks through sees it. If you want to keep it private, hide or edit it on LinkedIn too. The README alone doesn't do it.
-2. "Spring-style microservices." I wrote that for "Java microservices". Change it to the framework you actually use, or just "Java microservices".
-3. The 90% figure is your own claim from LinkedIn. Keep it only if you can explain how it was measured. Interviewers ask.
-4. Student or job status. I left out "seeking fresher roles" and the current job. Say so if you want a line like "open to AI/ML and backend roles".
-5. Email. It's already public on LinkedIn, so I kept it. Delete it if you prefer.
